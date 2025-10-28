@@ -1,0 +1,5 @@
+{
+  "name": "FleetFlow - Equipment Rental Manager",
+  "description": "A comprehensive application to manage your equipment fleet, customer rentals, driver trips, invoicing, and supplier rent-ins. Monitor your operations, track finances, and optimize your rental business with an intuitive interface.",
+  "requestFramePermissions": []
+}
